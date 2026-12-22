@@ -12,6 +12,7 @@
 - [Información](https://castleinternacional-cloud.github.io/castle-web/informacion.html)
 - [Cómo funciona](https://castleinternacional-cloud.github.io/castle-web/como-funciona.html)
 - [Preguntas frecuentes](https://castleinternacional-cloud.github.io/castle-web/preguntas.html)
+- [Guía: cómo atender los WhatsApp de una empresa de reformas](https://castleinternacional-cloud.github.io/castle-web/guia-whatsapp-reformas.html)
 - [Diagnóstico gratis](https://castleinternacional-cloud.github.io/castle-web/diagnostico.html)
 - [Contacto](https://castleinternacional-cloud.github.io/castle-web/contacto.html)
 
