@@ -1,0 +1,20 @@
+# Castle International
+
+> Servicio independiente para empresas de reformas en España: asistente de WhatsApp (Sofía), diagnóstico gratis y vídeos cortos para redes. Actualizado el 22 de diciembre de 2026.
+
+## Servicios
+- Sofía, asistente de WhatsApp: contesta al instante a quien escribe a la empresa, recoge los datos de cada reforma y avisa solo de las consultas en serio. No da precios ni agenda visitas.
+- Diagnóstico gratis: cuestionario de 10 a 15 minutos; informe en 48 horas con lo que se puede ordenar o automatizar. Sin compromiso.
+- Vídeos para redes: uno o dos vídeos por semana para Instagram y TikTok, con las obras de la empresa (obra real o explicativo animado). Sin permanencia.
+
+## Páginas
+- [Inicio](https://castleinternacional-cloud.github.io/castle-web/)
+- [Información](https://castleinternacional-cloud.github.io/castle-web/informacion.html)
+- [Cómo funciona](https://castleinternacional-cloud.github.io/castle-web/como-funciona.html)
+- [Preguntas frecuentes](https://castleinternacional-cloud.github.io/castle-web/preguntas.html)
+- [Diagnóstico gratis](https://castleinternacional-cloud.github.io/castle-web/diagnostico.html)
+- [Contacto](https://castleinternacional-cloud.github.io/castle-web/contacto.html)
+
+## Notas
+- Portafolio: el canal propio Nadie Te Lo Explica (TikTok @nadie_teloexplica). Su vídeo más visto tiene 463,2 mil vistas en TikTok (dato del 22 de diciembre de 2026). No es un canal de cliente y no se prometen los mismos resultados.
+- Castle International no está afiliado a WhatsApp ni a Meta.
