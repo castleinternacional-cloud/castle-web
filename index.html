@@ -3,26 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castle International · Diagnóstico gratis para empresas de reformas</title>
-<meta name="description" content="Diagnóstico gratis para empresas de reformas: descubre dónde pierdes clientes y qué se puede ordenar o automatizar. Informe en 48 horas.">
-<meta name="theme-color" content="#FBF8F1">
+<title>Castle International · Sofía, el asistente de WhatsApp para empresas de reformas</title>
+<meta name="description" content="Sofía contesta al instante a quien escribe a tu WhatsApp, recoge los datos de cada reforma y te avisa solo de las consultas en serio. Pruébala aquí.">
+<meta name="theme-color" content="#F1F2F4">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html" aria-label="Castle International, inicio"><svg class="emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M4 56h56"/>
-  <path d="M8 56V22h10v34M8 22v-4h3v3h4v-3h3v4"/>
-  <path d="M46 56V22h10v34M46 22v-4h3v3h4v-3h3v4"/>
-  <path d="M18 56V30h28v26M18 30v-3h4v3M26 30v-3h4v3M34 30v-3h4v3M42 30v-3h4v3"/>
-  <path d="M27 56V46a5 5 0 0 1 10 0v10"/>
-  <path d="M32 27V12M32 12l9 3-9 3"/>
-</svg><span>Castle <em>International</em></span></a>
+    <a class="brand" href="index.html" aria-label="Castle International, inicio"><img class="emblem" src="logo.svg" alt="" width="30" height="30"><span>Castle <em>International</em></span></a>
     <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
     <label for="menu-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
     <nav class="main-nav" aria-label="Principal"><a href="index.html" class="active" aria-current="page">Inicio</a><a href="informacion.html">Información</a><a href="como-funciona.html">Cómo funciona</a><a href="preguntas.html">Preguntas</a><a href="diagnostico.html">Diagnóstico gratis</a><a href="contacto.html">Contacto</a>
@@ -31,93 +24,93 @@
   </div>
 </header>
 <main id="contenido">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text reveal">
-      <p class="eyebrow">Para empresas de reformas</p>
-      <h1>Descubre dónde pierdes clientes.<br><em>Diagnóstico gratis de cómo atiendes tus consultas.</em></h1>
-      <p class="lead">Rellenas un cuestionario de 10-15 minutos y en 48 horas recibes un informe con lo que se puede ordenar o automatizar en tu empresa para no perder obras.</p>
+
+<section class="hero2" id="inicio">
+  <canvas id="rings" aria-hidden="true"></canvas>
+  <div class="wrap hero2-grid">
+    <div class="hero2-text">
+      <h1>Tus clientes escriben cuando estás en la obra. Sofía les contesta.</h1>
+      <p class="lead">Sofía atiende tu WhatsApp, recoge los datos de cada reforma y te avisa solo de las consultas en serio.</p>
       <div class="cta-row">
-        <a class="btn" href="diagnostico.html">Hacer el diagnóstico gratis</a>
-        <a class="btn btn-ghost" href="como-funciona.html">Cómo funciona</a>
+        <a class="btn" href="#demo" id="go-demo">Probar la demo</a>
+        <a class="btn btn-ghost" href="diagnostico.html">Hacer el diagnóstico gratis</a>
       </div>
-      <ul class="ticks">
-        <li>10-15 minutos, se guarda solo mientras lo rellenas</li>
-        <li>No pedimos datos de tus clientes</li>
-        <li>Informe en 48 horas, sin compromiso</li>
-      </ul>
+      <p class="hero2-foot">Hecho solo para empresas de reformas en España.</p>
     </div>
-    <div class="hero-visual reveal" aria-label="Qué incluye el informe">
-      <div class="card">
-        <h3>Qué recibes</h3>
-        <p><strong>1. Cómo trabajas hoy.</strong> Por dónde entran las consultas, quién las atiende y cuánto tardan.</p>
-        <p><strong>2. Dónde se pierde tiempo o clientes.</strong> Con lo que se puede ordenar o automatizar primero.</p>
-        <p><strong>3. Tu siguiente paso.</strong> Una recomendación concreta, y tú decides si la haces.</p>
+
+    <div class="hero2-demo">
+      <div class="phone" id="demo" role="group" aria-label="Demo de Sofía en WhatsApp">
+        <div class="phone-top">
+          <span class="avatar" aria-hidden="true">S</span>
+          <div class="who"><b>Sofía</b><small>asistente de tu empresa de reformas</small></div>
+          <span class="clock" aria-hidden="true">23:42</span>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div class="quick" id="quick"></div>
+        <p class="phone-note">Demo de ejemplo: no se envía ningún mensaje.</p>
       </div>
+
+      <aside class="owner" id="owner" aria-label="Lo que recibes tú">
+        <p class="owner-head">Lo que ves tú, el dueño</p>
+        <p class="owner-empty" id="owner-empty">Elige una respuesta en el teléfono y aquí verás el aviso.</p>
+        <dl class="owner-data" id="owner-data" hidden>
+          <dt>Obra</dt><dd id="o-obra"></dd>
+          <dt>Cuándo</dt><dd id="o-plazo"></dd>
+          <dt>Contacto</dt><dd id="o-contacto"></dd>
+          <dt>Recibido</dt><dd>Hoy a las 23:42, mientras dormías</dd>
+        </dl>
+        <p class="owner-state" id="owner-state" hidden></p>
+      </aside>
     </div>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap trio">
-    <div class="card reveal"><span class="num">01</span><h3>Ninguna consulta se pierde</h3><p>Vemos por dónde llegan los clientes y dónde se enfrían: respuestas lentas, presupuestos sin seguimiento, datos sin apuntar.</p></div>
-    <div class="card reveal"><span class="num">02</span><h3>Sabes qué mejorar primero</h3><p>No todo necesita tecnología. A veces basta con ordenar una hoja o crear un aviso. Te decimos qué compensa y qué no.</p></div>
-    <div class="card reveal"><span class="num">03</span><h3>Tú decides</h3><p>El diagnóstico es gratis y no te obliga a nada. Si quieres que lo montemos, lo hablamos después.</p></div>
-  </div>
-</section>
-
-<section class="section alt">
+<section class="compare">
   <div class="wrap">
-    <p class="eyebrow">Dos formas de empezar</p>
-    <h2>Primero ordenamos, después automatizamos</h2>
-    <div class="grid2">
-      <article class="panel reveal">
-        <h3>Diagnóstico gratis</h3>
-        <p>Un cuestionario de 10-15 minutos y un informe en 48 horas con dónde se pierden consultas y qué conviene ordenar o automatizar primero.</p>
-        <p><a class="btn" href="diagnostico.html">Hacer el diagnóstico</a></p>
+    <h2>Lo que cambia en tu semana</h2>
+    <div class="compare-grid">
+      <article class="side before">
+        <h3>Sin Sofía</h3>
+        <ul>
+          <li>El mensaje de las 23:40 se contesta al día siguiente, cuando el cliente ya habló con otra empresa.</li>
+          <li>Haces las mismas preguntas en cada consulta: ciudad, tipo de obra, plazo.</li>
+          <li>No sabes quién va en serio hasta que dedicas tiempo a cada uno.</li>
+        </ul>
       </article>
-      <article class="panel reveal">
-        <h3>Sofía, asistente de WhatsApp</h3>
-        <p>Responde al instante a quien escribe a tu WhatsApp, recoge los datos de cada obra y te avisa. Tú solo contactas a los que van en serio.</p>
-        <p><a class="btn btn-ghost" href="informacion.html#sofia">Ver qué hace Sofía</a></p>
+      <article class="side after">
+        <h3>Con Sofía</h3>
+        <ul>
+          <li>Responde en segundos, de día y de noche.</li>
+          <li>Recoge los datos de la obra antes de que tú intervengas.</li>
+          <li>Te avisa solo de las consultas en serio. Tú solo llamas a esas.</li>
+        </ul>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
-    <div class="reveal">
-      <p class="eyebrow">El problema</p>
-      <h2>Muchas consultas llegan. Pocas se cierran.</h2>
+<section class="start">
+  <div class="wrap start-grid">
+    <div>
+      <h2>Antes de montar nada, mira dónde pierdes consultas</h2>
+      <p>El diagnóstico es un cuestionario de 10 a 15 minutos. En 48 horas recibes un informe con lo que se puede ordenar o automatizar primero, y tú decides si lo haces.</p>
     </div>
-    <div class="reveal">
-      <p>Las empresas de reformas reciben mensajes y llamadas a todas horas, y entre la obra y los presupuestos es fácil que alguna se pierda o se conteste tarde.</p>
-      <p>Con el diagnóstico ves, con datos de tu propia empresa, dónde se escapan y qué arreglar primero.</p>
-      <a class="link" href="diagnostico.html">Empezar el diagnóstico →</a>
+    <div class="start-card">
+      <ul class="ticks">
+        <li>Es gratis y no te obliga a nada</li>
+        <li>No pedimos datos de tus clientes</li>
+        <li>Se guarda solo mientras lo rellenas</li>
+      </ul>
+      <a class="btn" href="diagnostico.html">Hacer el diagnóstico gratis</a>
     </div>
-  </div>
-</section>
-
-<section class="cta-band">
-  <div class="wrap reveal">
-    <h2>Haz el diagnóstico de tu empresa, gratis</h2>
-    <p>10-15 minutos. Sin compromiso.</p>
-    <a class="btn btn-light" href="diagnostico.html">Empezar ahora</a>
   </div>
 </section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap foot">
     <div>
-      <a class="brand" href="index.html"><svg class="emblem" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M4 56h56"/>
-  <path d="M8 56V22h10v34M8 22v-4h3v3h4v-3h3v4"/>
-  <path d="M46 56V22h10v34M46 22v-4h3v3h4v-3h3v4"/>
-  <path d="M18 56V30h28v26M18 30v-3h4v3M26 30v-3h4v3M34 30v-3h4v3M42 30v-3h4v3"/>
-  <path d="M27 56V46a5 5 0 0 1 10 0v10"/>
-  <path d="M32 27V12M32 12l9 3-9 3"/>
-</svg><span>Castle <em>International</em></span></a>
+      <a class="brand" href="index.html"><img class="emblem" src="logo.svg" alt="" width="30" height="30"><span>Castle <em>International</em></span></a>
       <p class="muted">Diagnóstico y automatización para empresas de reformas.</p>
     </div>
     <div class="foot-links">
@@ -132,5 +125,7 @@
 </footer>
 <script src="config.js"></script>
 <script src="site.js"></script>
+<script src="demo.js"></script>
+<script src="hero.js"></script>
 </body>
 </html>

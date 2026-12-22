@@ -68,7 +68,7 @@
     document.head.appendChild(l);
     import('https://cdn.jsdelivr.net/npm/@n8n/chat@0.50.0/dist/chat.bundle.es.js').then(function (m) {
       m.createChat({ webhookUrl: C.chatUrl, loadPreviousSession: false, showWelcomeScreen: false, initialMessages: ['¡Hola! Soy el asistente de Castle International. ¿En qué te puedo ayudar?'], i18n: { en: { title: 'Castle International', subtitle: 'Pregúntanos lo que quieras', footer: '', getStarted: 'Nueva conversación', inputPlaceholder: 'Escribe tu pregunta…' } } });
-      addTeaser();
+      if (!document.getElementById('demo')) addTeaser(); // en el inicio ya hay una demo visible
     });
   }
 
